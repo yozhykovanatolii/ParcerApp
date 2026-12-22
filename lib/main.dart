@@ -1,7 +1,9 @@
 import 'package:flutter/material.dart';
+import 'package:parcer_touch_tunes_app/dependencies.dart';
 import 'package:parcer_touch_tunes_app/feature/home/view/home_page.dart';
 
 void main() {
+  Dependencies.setupDependencies();
   runApp(const ParcerApp());
 }
 
