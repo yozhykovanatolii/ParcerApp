@@ -62,8 +62,10 @@ class _HomeView extends StatelessWidget {
                           style: Theme.of(context).textTheme.titleLarge,
                         ),
                         const SizedBox(height: 10),
-                        const Expanded(
-                          child: SongsListView(),
+                        Expanded(
+                          child: SongsListView(
+                            songs: state.songs,
+                          ),
                         ),
                       ],
                     );
