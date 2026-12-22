@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:parcer_touch_tunes_app/feature/home/view/home_page.dart';
 
 void main() {
   runApp(const ParcerApp());
@@ -9,6 +10,8 @@ class ParcerApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return const MaterialApp();
+    return const MaterialApp(
+      home: HomePage(),
+    );
   }
 }
